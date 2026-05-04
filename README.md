@@ -1,6 +1,6 @@
 # Hi there, I'm Quoc Cuong 👋
 
-### 👨‍💻 Computer Networking Student | IT Tutor
+### 👨‍💻 Computer IT Student | IT Tutor
 Tôi là sinh viên năm 2 ngành IT tại HCMUTE, đam mê xây dựng các hệ thống mạng và ứng dụng phần mềm thực tế.
 
 - 🔭 Tôi đang phát triển: **Green Network** (Chat App) & **Agriculture Management System**.
