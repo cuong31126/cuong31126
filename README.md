@@ -7,8 +7,8 @@
   **Information Technology Student @ HCMUTE** | **Java Backend & Full-Stack Developer**
 
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN_USERNAME) <!-- REPLACE WITH YOUR LINKEDIN -->
-  [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@gmail.com) <!-- REPLACE WITH YOUR EMAIL -->
-  [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/YOUR_FACEBOOK_USERNAME) <!-- REPLACE WITH YOUR FACEBOOK -->
+  [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lequoccuong31126@gmail.com) <!-- REPLACE WITH YOUR EMAIL -->
+  [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://web.facebook.com/le.quoc.cuong.264421) <!-- REPLACE WITH YOUR FACEBOOK -->
 
 </div>
 
@@ -78,15 +78,18 @@ I am a passionate 3rd-year Information Technology student at **Ho Chi Minh City 
 
 <div align="center">
 
-  <img src="https://github-readme-stats.vercel.app/api?username=cuong31126&show_icons=true&theme=radical&count_private=true&hide_border=true" height="175" alt="Cuong's Stats" />
+  <!-- Thống kê chung (Đã cập nhật domain ổn định) -->
+  <img src="https://github-readme-stats.vercel.app/api?username=cuong31126&show_icons=true&theme=radical&hide_border=true" height="175" alt="Cuong's Stats" />
+  
+  <!-- Thống kê ngôn ngữ -->
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cuong31126&layout=compact&theme=radical&hide_border=true" height="175" alt="Top Languages" />
 
   <br/><br/>
 
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=cuong31126&theme=radical&hide_border=true" alt="GitHub Streak" />
+  <!-- Thống kê chuỗi ngày commit (Streak - Đã sửa domain Heroku bị chết) -->
+  <img src="https://streak-stats.demolab.com/?user=cuong31126&theme=radical&hide_border=true" alt="GitHub Streak" />
 
 </div>
-
 #### 📌 Repository & Contribution Activity Pins
 *(Add pinned repositories in your main GitHub profile settings to showcase your best code directly to recruiters!)*
 
