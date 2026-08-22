@@ -74,20 +74,19 @@ I am a passionate 3rd-year Information Technology student at **Ho Chi Minh City 
 
 ---
 
-### 📊 GitHub Statistics & Pin Showcase
+### 🏆 GitHub Trophies & Contributions
 
 <div align="center">
 
-  <!-- Thống kê chung (Đã cập nhật domain ổn định) -->
-  <img src="https://github-readme-stats.vercel.app/api?username=cuong31126&show_icons=true&theme=radical&hide_border=true" height="175" alt="Cuong's Stats" />
-  
-  <!-- Thống kê ngôn ngữ -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cuong31126&layout=compact&theme=radical&hide_border=true" height="175" alt="Top Languages" />
+  <!-- Cúp danh hiệu GitHub (Cực kỳ ổn định) -->
+  <img src="https://github-profile-trophy.vercel.app/?username=cuong31126&theme=radical&no-frame=true&column=4" alt="GitHub Trophies" />
 
   <br/><br/>
 
-  <!-- Thống kê chuỗi ngày commit (Streak - Đã sửa domain Heroku bị chết) -->
-  <img src="https://streak-stats.demolab.com/?user=cuong31126&theme=radical&hide_border=true" alt="GitHub Streak" />
+  <!-- Biểu đồ đóng góp Snake Animation -->
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=cuong31126&theme=react-dark&hide_border=true" width="100%" alt="Activity Graph" />
+
+</div>
 
 </div>
 #### 📌 Repository & Contribution Activity Pins
